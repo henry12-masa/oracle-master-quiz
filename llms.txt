@@ -1,0 +1,41 @@
+# Oracle資格クイズ
+
+> 「Oracle資格クイズ」は、全600問を収録したブラウザで遊べる無料のクイズサイトです。会員登録やアプリのインストールは不要で、スマートフォン・パソコンのどちらからでもすぐに挑戦できます。Oracle Certified Java Programmer Silver SE 11、Gold SE 11、Oracle Master Bronze、Oracle Master Silverの対策クイズ。各カテゴリ150問から50問ランダム出題。
+
+- 収録問題数: 600問
+- 形式: 選択式クイズ（ブラウザで動作・無料・登録不要）
+
+## ページ
+
+- [Oracle資格クイズ](https://oracle-master-quiz.vercel.app/): Oracle Certified Java Programmer Silver SE 11、Gold SE 11、Oracle Master Bronze、Oracle Master Silverの対策クイズ。各カテゴリ150問から50問ランダム出題。
+
+## 例題
+
+- Q. Java Gold SE 11 練習問題1：ラムダ式で関数型インタフェースを表す条件は？
+  - 選択肢: 抽象メソッドが1つ / 抽象メソッドが2つ / staticメソッドが必須 / defaultメソッド禁止
+  - 正解: 抽象メソッドが1つ
+- Q. Java Gold SE 11 練習問題27：java.nio.fileでパスを表す代表的型は？
+  - 選択肢: Socket / Locale / Path / FileReader
+  - 正解: Path
+- Q. Java Gold SE 11 練習問題53：Streamで終端操作に当たるものは？
+  - 選択肢: collect / map / filter / peek
+  - 正解: collect
+- Q. Java Gold SE 11 練習問題79：モジュール定義ファイル名は？
+  - 選択肢: pom.xml / manifest.mf / module-info.java / package-info.java
+  - 正解: module-info.java
+- Q. Java Gold SE 11 練習問題105：try-with-resourcesで自動クローズされる条件は？
+  - 選択肢: AutoCloseableを実装している / Serializableを実装している / staticである / finalである
+  - 正解: AutoCloseableを実装している
+
+## よくある質問
+
+- 「Oracle資格クイズ」は無料で使えますか？
+  - はい。すべての問題を無料で解けます。会員登録やアプリのインストールも必要ありません。
+- 問題は何問ありますか？
+  - 全600問を収録しています（4つの問題セット）。
+- スマートフォンでも解けますか？
+  - はい。スマートフォン・タブレット・パソコンのブラウザに対応しています。
+
+最終更新: 2026-12-05
+
+<!-- aio-generated -->
